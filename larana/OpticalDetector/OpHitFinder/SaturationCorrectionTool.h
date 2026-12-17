@@ -26,7 +26,7 @@ namespace pmtana {
     virtual void CorrectSaturation(pmtana::Waveform_t const& wf,
                                    pmtana::pulse_param& pulse,
                                    double pedestal,
-    				   int ch) = 0;
+                                   int ch) = 0;
   };
 
 } // namespace pmtana
